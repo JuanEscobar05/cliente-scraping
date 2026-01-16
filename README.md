@@ -104,7 +104,7 @@ http://localhost:5173
 ## 📡 Funcionalidad Principal
 
 * Interfaz para visualizar datos obtenidos mediante scraping.
-* Posible consumo de API REST.
+* Consumo de API REST.
 * Renderizado dinámico de información.
 
 > ⚠️ Nota: El backend o servicio de scraping no está incluido en este repositorio.
@@ -121,22 +121,10 @@ http://localhost:5173
 
 ## 🚀 Mejoras Futuras
 
-* Integración directa con backend de scraping.
 * Manejo de errores y estados de carga.
 * Autenticación de usuarios.
 * Filtros y búsqueda avanzada.
 * Despliegue en Vercel o Netlify.
-
----
-
-## 💼 Enfoque para Entrevista
-
-Este proyecto demuestra:
-
-* Conocimiento en React moderno.
-* Uso de Vite para optimización.
-* Manejo de Tailwind CSS.
-* Organización de proyecto frontend.
 
 ---
 
@@ -145,8 +133,4 @@ Este proyecto demuestra:
 **Juan Escobar**
 Estudiante de Desarrollo de Software
 
----
 
-## 📄 Licencia
-
-Proyecto de uso académico y demostrativo.
