@@ -107,7 +107,7 @@ http://localhost:5173
 * Consumo de API REST.
 * Renderizado dinámico de información.
 
-> ⚠️ Nota: El backend o servicio de scraping no está incluido en este repositorio.
+> ⚠️ Nota: El backend o servicio de scraping no está incluido en este repositorio, el repositorio del backend es: https://github.com/JuanEscobar05/Scraping.git.
 
 ---
 
